@@ -1,4 +1,5 @@
-import React, { Fragment, useState } from "react";
+import PropTypes from "prop-types";
+import { Fragment, useState } from "react";
 
 import {
   GoogleMap,
@@ -8,7 +9,6 @@ import {
 } from "@react-google-maps/api";
 import pin1 from "../../worldmap/redpin.svg";
 import pin2 from "../../worldmap/blackpin.svg";
-import pin3 from "../../worldmap/bluepin.svg";
 import bedeschi from "/partnerlogo/bedeschi.svg";
 import chmc from "/partnerlogo/chmc.png";
 import ctp from "/partnerlogo/ctp.png";
@@ -527,7 +527,7 @@ function ReferencesContent() {
         <li>&#8226; SOMA 4000TPD Cement Plant Project</li>
         <li>&#8226; Sönmez Cement5000 TPD EP Supply</li>
         <li>&#8226; Göltas12MWWaste Heat Energy Power Plant</li>
-        <li>&#8226; Kipas8MWWaste Heat Energy Power Plant</li>
+        <li>&#8226; Kipas8MWWaste Heat Energy&nbsp;Power&nbsp;Plant</li>
         <li>&#8226; TOROS Port/TEKFEN Yumurtalık-ADANA</li>
         <li>&#8226; MEDCEM Shiploader and Conveyor Systems</li>
         <li>&#8226; SÖNMEZ Shiploader and Ports Project</li>
@@ -536,11 +536,11 @@ function ReferencesContent() {
           &#8226; OyakAdana 600tph Crusher with apron feeder,  Preblending
           Equipment Gokay Insaat Madencilik
         </li>
-        <li>&#8226; Algerian Φ3.2X13m Ball Mill System Project</li>
+        <li>&#8226; Algerian Φ3.2X13m Ball Mill System&nbsp;Project</li>
         <li>&#8226; EP+S new production line</li>
-        <li>&#8226; Paper Bag Production line construction</li>
-        <li>&#8226; OYAKAbidjanCoal Grinding Station Consturiction</li>
-        <li>&#8226; QCC4 5500TPD Clinker Production Line Project</li>
+        <li>&#8226; Paper Bag Production line&nbsp;construction</li>
+        <li>&#8226; OYAKAbidjanCoal Grinding Station&nbsp;Consturiction</li>
+        <li>&#8226; QCC4 5500TPD Clinker Production&nbsp;Line&nbsp;Project</li>
         <li>
           {" "}
           &#8226;{" "}
@@ -722,3 +722,10 @@ function PartnersContent() {
     </div>
   </div>
 </div>; */
+
+TabButton.propTypes = {
+  label: PropTypes.string,
+  selected: PropTypes.bool,
+  onClick: PropTypes.func,
+  borderColor: PropTypes.string,
+};

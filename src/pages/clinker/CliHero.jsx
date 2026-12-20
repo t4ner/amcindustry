@@ -1,4 +1,3 @@
-import React from "react";
 import heroImage from "/clinker/clinker1.jpg";
 import Navbar from "../../components/navbar/Navbar";
 function CliHero() {

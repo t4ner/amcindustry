@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import { useEffect } from "react";
 import CliHero from "./CliHero";
 import clinker2 from "/clinker/clinker2.jpeg";
 import clinker3 from "/clinker/clinker3.jpeg";

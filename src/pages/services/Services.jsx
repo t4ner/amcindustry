@@ -1,4 +1,3 @@
-import React from "react";
 import { Link } from "react-router-dom";
 import SHero from "./components/SHero";
 import Footer from "../../components/footer/Footer";
@@ -10,8 +9,6 @@ import services5 from "/services/services5.jpg";
 import services6 from "/services/services6.jpg";
 import services7 from "/services/services7.jpg";
 import services8 from "/services/services8.jpg";
-import leonsphoto from "/homepageimg/nbr2.jfif";
-import logo2 from "/logo/logo.png"
 import "./services.css"
 import AOS from "aos";
 import "aos/dist/aos.css"

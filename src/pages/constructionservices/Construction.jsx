@@ -1,4 +1,3 @@
-import React from "react";
 
 import const2 from "/construction/const2.jpg";
 import const3 from "/construction/const3.jpg";

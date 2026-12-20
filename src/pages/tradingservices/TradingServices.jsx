@@ -1,4 +1,3 @@
-import React from "react";
 import THero from "./THero";
 import trading1 from "/trading/trading1.jpeg";
 import trading2 from "/trading/trading2.jpeg";

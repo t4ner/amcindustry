@@ -1,4 +1,3 @@
-import React, { useState, useEffect } from "react";
 import heroImage from "/services/services.jpg"; // Assuming you want to display only one image
 import Navbar from "../../../components/navbar/Navbar";
 

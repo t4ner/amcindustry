@@ -1,4 +1,3 @@
-import React from "react";
 import steel from "/steel/steel.jpeg";
 import AOS from "aos";
 import "aos/dist/aos.css";

@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import { useEffect } from "react";
 import CoaHero from "./CoaHero";
 import coal2 from "/coal/coal2.webp";
 import coal3 from "/coal/coal3.jpeg";

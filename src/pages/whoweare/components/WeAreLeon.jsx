@@ -1,4 +1,3 @@
-import React from "react";
 import weareleon from "/whoweare/we-are-leon.webp";
 import AOS from "aos";
 import "aos/dist/aos.css"

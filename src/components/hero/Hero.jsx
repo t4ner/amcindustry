@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import firstheroimage from "/homepageimg/firstheroimage.jpg";
 import secondheroimage from "/equipment/liman.jpg";
 import thirdheroimage from "/homepageimg/turkmenbasi.jpg";
@@ -18,7 +18,7 @@ function Hero() {
       );
     }, 5000);
     return () => clearInterval(interval);
-  }, []);
+  }, [backgrounds.length]);
 
   useEffect(() => {
     setTextTransition(false);

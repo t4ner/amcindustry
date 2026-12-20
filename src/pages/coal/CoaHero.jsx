@@ -1,4 +1,3 @@
-import React from "react";
 import heroImage from "/coal/coal1.jpeg";
 import Navbar from "../../components/navbar/Navbar";
 function CoaHero() {

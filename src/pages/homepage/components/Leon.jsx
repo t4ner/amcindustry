@@ -1,4 +1,3 @@
-import React from "react";
 import leonsphoto from "/homepageimg/leonlast.jpeg";
 import logo2 from "/logo/logo.png";
 import "./leon.css";

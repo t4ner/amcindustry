@@ -1,4 +1,3 @@
-import React from "react";
 
 import thirdheroimage from "/homepageimg/thirdheroimage.jpeg";
 import AOS from "aos";

@@ -1,9 +1,7 @@
-import React from "react";
 import EHero from "./EHero";
 import equipment2 from "/equipment/equipment2.jpg";
 import equipment3 from "/equipment/liman.jpg";
 import equipment6 from "/equipment/equipment6.jpeg";
-import equipment7 from "/equipment/equipment7.jpeg";
 import equipment8 from "/equipment/equipment8.jpeg";
 
 import equipment4 from "/equipment/Resim4.png";

@@ -1,4 +1,3 @@
-import React from "react";
 
 import Navbar from "../../../components/navbar/Navbar";
 import services7 from "/services/services7.jpg";

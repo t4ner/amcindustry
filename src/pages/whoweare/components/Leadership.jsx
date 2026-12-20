@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import leader1 from "/leadership/leader1.jpg";
 import industry from "/whoweare/industryicon.svg";
 import marketing from "/whoweare/marketingicon.svg";
