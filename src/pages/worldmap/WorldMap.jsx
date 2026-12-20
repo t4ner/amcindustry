@@ -1,3 +1,4 @@
+import RuntimeMap from "../../components/RuntimeMap.jsx";
 import PropTypes from "prop-types";
 import { Fragment, useState } from "react";
 import WoHero from "./WoHero";
@@ -13,7 +14,7 @@ import {
   GoogleMap,
   InfoWindow,
   Marker,
-  useLoadScript,
+
 } from "@react-google-maps/api";
 import pin1 from "./redpin.svg";
 import pin2 from "./blackpin.svg";
@@ -188,9 +189,7 @@ function WorldMap() {
       borderColor: "cyan-500",
     },
   };
-  const { isLoaded } = useLoadScript({
-    googleMapsApiKey: "AIzaSyBAt3ty-ZbtfE9ZrT-VDgE0Q3JRgKOEMTA",
-  });
+
 
   const [activeMarker, setActiveMarker] = useState(null);
 
@@ -208,7 +207,7 @@ function WorldMap() {
       <Fragment>
         <div className="container mt-20">
           <div style={{ height: "90vh", width: "100%" }}>
-            {isLoaded ? (
+            <RuntimeMap>
               <GoogleMap
                 center={{ lat: 41.069451, lng: 29.0119 }}
                 zoom={3}
@@ -370,7 +369,7 @@ function WorldMap() {
                   </Marker>
                 ))}
               </GoogleMap>
-            ) : null}
+            </RuntimeMap>
           </div>
         </div>
       </Fragment>

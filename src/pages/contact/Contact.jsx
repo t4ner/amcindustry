@@ -1,3 +1,4 @@
+import RuntimeMap from "../../components/RuntimeMap.jsx";
 import PropTypes from "prop-types";
 import { useState } from "react";
 import Footer from "../../components/footer/Footer";
@@ -10,7 +11,7 @@ import {
   GoogleMap,
   InfoWindow,
   Marker,
-  useLoadScript,
+
 } from "@react-google-maps/api";
 
 import pin5 from "./bluepin.svg";
@@ -74,9 +75,7 @@ function Contact() {
   };
 
 
-  const { isLoaded } = useLoadScript({
-    googleMapsApiKey: "AIzaSyBAt3ty-ZbtfE9ZrT-VDgE0Q3JRgKOEMTA",
-  });
+
 
   const [activeMarker, setActiveMarker] = useState(null);
 
@@ -166,7 +165,7 @@ function Contact() {
           <Fragment>
             <div className="container mt-10 md:mt-20">
               <div>
-                {isLoaded ? (
+                <RuntimeMap>
                   <GoogleMap
                     center={{ lat: 41.069451, lng: 29.0119 }}
                     zoom={2}
@@ -330,7 +329,7 @@ function Contact() {
                       </Marker>
                     ))}
                   </GoogleMap>
-                ) : null}
+                </RuntimeMap>
               </div>
             </div>
           </Fragment>

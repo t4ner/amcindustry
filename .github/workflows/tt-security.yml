@@ -1,0 +1,41 @@
+name: PR security and production build
+on:
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: security-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Scan proposed commits and current tree
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz -o "$RUNNER_TEMP/gl.tar.gz"
+          echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  $RUNNER_TEMP/gl.tar.gz" | sha256sum -c -
+          tar -C "$RUNNER_TEMP" -xzf "$RUNNER_TEMP/gl.tar.gz" gitleaks
+          "$RUNNER_TEMP/gitleaks" git --redact=100 --log-opts="$BASE..$HEAD_SHA" .
+          "$RUNNER_TEMP/gitleaks" dir --redact=100 .
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: npm ci --no-audit --no-fund
+      - run: npm audit --audit-level=high
+      - run: npm audit --omit=dev --audit-level=moderate
+      - run: npm run lint
+      - run: npm test --if-present
+      - run: npm run build
+      - name: Build production image locally
+        run: docker build --pull --platform linux/amd64 -t local/pr-check:ci .
