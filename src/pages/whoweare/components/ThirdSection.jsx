@@ -1,4 +1,3 @@
-import React from "react";
 import whoweare3 from "/whoweare/projectmanagent.jpg";
 function ThirdSection() {
   return (

@@ -1,4 +1,3 @@
-import React from "react";
 import whoweare5 from "/whoweare/2.jpg";
 function FiftySection() {
   return (

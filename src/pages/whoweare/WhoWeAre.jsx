@@ -1,15 +1,5 @@
-import React from "react";
 import WHero from "./components/WHero";
-import industryicon from "/whoweare/industryicon.svg";
-import marketingicon from "/whoweare/marketingicon.svg";
-import FirstSection from "./components/FirstSection";
-import SecondSection from "./components/SecondSection";
-import ThirdSection from "./components/ThirdSection";
-import FourthSection from "./components/FourthSection";
-import FiftySection from "./components/FiftySection";
 import Footer from "../../components/footer/Footer";
-import WeAreLeon from "./components/WeAreLeon";
-import Leadership from "./components/Leadership";
 import WhoWeAreWorldMap from "./components/WhoWeAreWorldMap";
 
 function WhoWeAre() {
@@ -59,7 +49,7 @@ function WhoWeAre() {
         the Cement, Iron & Steel, Energy, and Mining sectors. It places great
         importance on customer satisfaction, striving for excellence, continuous
         improvement, and surpassing customer expectations, all of which have
-        remained central to the company's core values. Its team, comprised of
+        remained central to the company&apos;s core values. Its team, comprised of
         highly experienced professionals and expert engineers, consistently
         brings innovations for clients and utilizes new technological
         advancements.

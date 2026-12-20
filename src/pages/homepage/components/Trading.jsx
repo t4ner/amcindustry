@@ -1,4 +1,3 @@
-import React from "react";
 import trading from "/services/services1.jpg";
 import AOS from "aos";
 import "aos/dist/aos.css"
@@ -41,7 +40,7 @@ function Trading() {
             The company prepares tailor-made logistics solutions for each
             customer and their needs.{" "}
           </p>
-          <p>Innovative logistics and supply-chain services and solutions.</p>
+          <p>Innovative logistics and supply-chain services&nbsp;and&nbsp;solutions.</p>
         </div>
       </div>
     </div>

@@ -1,7 +1,4 @@
-import React, { useEffect } from "react";
 import Hero from "../../components/hero/Hero";
-import Purpose from "./components/Purpose";
-import Commodities from "./components/Commodities";
 import Cements from "./components/Cements";
 import Stories from "./components/Stories";
 import Footer from "../../components/footer/Footer";

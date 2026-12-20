@@ -1,4 +1,3 @@
-import React from "react";
 import heroImage from "/finance/finance1.jpeg";
 import Navbar from "../../components/navbar/Navbar";
 

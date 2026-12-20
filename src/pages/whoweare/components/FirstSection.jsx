@@ -1,4 +1,3 @@
-import React from "react";
 import whoweare1 from "/whoweare/whowearemain.jpg";
 function FirstSection() {
   return (
@@ -30,7 +29,7 @@ function FirstSection() {
             information within a supply chain and between the points of origin
             and consumption. The company prepares tailor-made logistics
             solutions for each customer and their needs. innovative logistics
-            and supply-chain services and solutions.
+            and supply-chain services&nbsp;and&nbsp;solutions.
           </p>
         </div>
       </div>

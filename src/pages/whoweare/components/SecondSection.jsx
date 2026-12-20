@@ -1,4 +1,3 @@
-import React from "react";
 import whoweare2 from "/whoweare/1.jpg";
 function SecondSection() {
   return (

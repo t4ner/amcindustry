@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import "./contactnavbar.css";
 import logo from "/logo/logo.png";
 import { Link} from "react-router-dom";

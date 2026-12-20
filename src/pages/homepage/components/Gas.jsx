@@ -1,4 +1,3 @@
-import React from "react";
 import thirdheroimage from "/gas/gas.jpeg";
 import AOS from "aos";
 import "aos/dist/aos.css";

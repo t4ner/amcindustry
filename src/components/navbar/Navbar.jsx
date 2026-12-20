@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import "./navbar.css";
 import "./navbar2.css";
 
@@ -278,7 +278,7 @@ function Navbar() {
             </li>
           </ul>
         </nav>
-        <label for="nav_check" className="hamburger">
+        <label htmlFor="nav_check" className="hamburger">
           <div></div>
           <div></div>
           <div></div>

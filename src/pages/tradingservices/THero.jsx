@@ -1,4 +1,3 @@
-import React from "react";
 import heroImage from "/services/services1.jpg"; // Assuming you want to display only one image
 import Navbar from "../../components/navbar/Navbar";
 

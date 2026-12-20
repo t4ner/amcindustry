@@ -1,4 +1,5 @@
-import React, { useRef, useState } from "react";
+import PropTypes from "prop-types";
+import { useState } from "react";
 import Footer from "../../components/footer/Footer";
 import AOS from "aos";
 import "aos/dist/aos.css";
@@ -71,11 +72,8 @@ function Contact() {
       borderColor: "black",
     },
   };
-  const form = useRef(null);
 
 
-  const mapUrl =
-    "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12032.365840604098!2d29.0155549!3d41.0669934!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab64f5d340001%3A0xa9d5a3c5df59f675!2zTEVPTiBEScWeIFTEsENBUkVUIEVORMOcU1RSxLAgVkUgTUFERU5DxLBMxLBLIEEuxZ4u!5e0!3m2!1str!2str!4v1711139735280!5m2!1str!2str";
   const { isLoaded } = useLoadScript({
     googleMapsApiKey: "AIzaSyBAt3ty-ZbtfE9ZrT-VDgE0Q3JRgKOEMTA",
   });
@@ -140,7 +138,7 @@ function Contact() {
                 style={{ border: 0 }}
                 allowfullscreen
                 loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
+                referrerPolicy="no-referrer-when-downgrade"
               ></iframe>
             </div>
           </div>
@@ -387,3 +385,10 @@ function OfficesContent() {
     </div>
   );
 }
+
+TabButton.propTypes = {
+  label: PropTypes.string,
+  selected: PropTypes.bool,
+  onClick: PropTypes.func,
+  borderColor: PropTypes.string,
+};

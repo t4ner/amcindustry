@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import { useEffect } from "react";
 import AltHero from "./AltHero";
 import alternative2 from "/alternative/alternative2.jpg";
 import alternative3 from "/alternative/alternative3.jpg";

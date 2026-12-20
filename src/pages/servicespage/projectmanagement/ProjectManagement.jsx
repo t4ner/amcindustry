@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import { useEffect } from "react";
 import ProHero from "./ProHero";
 import services5 from "/services/services5.jpg";
 import Footer from "../../../components/footer/Footer";

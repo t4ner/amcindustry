@@ -1,4 +1,3 @@
-import React from "react";
 import stories1 from "/homepageimg/stories4.jpeg";
 import stories2 from "/homepageimg/stories2.jpg";
 import stories3 from "/homepageimg/stories3.jpg";
