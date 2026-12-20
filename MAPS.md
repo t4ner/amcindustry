@@ -1,0 +1,3 @@
+# Google Maps
+
+Bu uygulamaya özel tarayıcı anahtarını yayından önce Google Maps JavaScript API ve sitenin HTTPS referansıyla kısıtlayın. Üretim dosyasını repo dışında hazırlayın. Tek alanlı JSON nesnesinin alan adı `googleMapsApiKey` olmalıdır. Container içine `/usr/share/nginx/html/maps-config.json` yoluna salt okunur bağlayın. Nginx kullanıcısı dosyayı okuyabilmelidir. Bu değer ziyaretçiye açıktır. Sunucu sırları eklemeyin. Yapılandırma veya Google bağlantısı yoksa harita alanı geçici olarak kullanılamaz mesajı gösterir. Yerel geliştirme için Git dışında kalan public/maps-config.json kullanılabilir.

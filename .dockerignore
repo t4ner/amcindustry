@@ -21,3 +21,5 @@
 **/id_ed25519*
 **/*secret*
 **/*token*
+
+**/maps-config.json
